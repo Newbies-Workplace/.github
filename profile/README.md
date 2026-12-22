@@ -1,7 +1,6 @@
 # Houston, mamy Newbies 🚀
 
 [![](https://dcbadge.vercel.app/api/server/u9tuJWkXYg)](https://discord.gg/u9tuJWkXYg)
-[![](https://img.shields.io/badge/Our-website-2B2E97?style=for-the-badge)](http://newbies.pl)
 
 Cześć, z tej strony Newbies, czyli młoda grupa pasjonatów programowania wszelkiego rodzaju. Przeprowadzamy wspólne spotkania, tworzymy projekty które rozwijają naszą wiedzę oraz wymieniamy się niezliczoną ilością memów o IT.
 
@@ -32,7 +31,7 @@ Jeśli kodzisz lub kodziłeś coś ciekawego i chciałbyś się tym pochwalić l
 
 ## Projekty z którymi zmagamy się aktualnie:
 
-### Retromachina (https://retro.newbies.pl/)
+### Retromachina (https://retromachine.eu/)
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -44,7 +43,7 @@ Jeśli kodzisz lub kodziłeś coś ciekawego i chciałbyś się tym pochwalić l
 
 Retromachina to narzędzie służącego do pomocy przy przeprowadzaniu retrospektyw. (Wydarzenie w metodyce SCRUM)
 
-### Jeteo (https://jeteo.newbies.pl/)
+### Jeteo
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
